@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Automatically transforms your app icons into **Dark Mode** or **Tinted** icons (inspired by iOS 18+) with zero icon packs or SnowBoard required.\n\n- **Dark Mode:** Detects flat & gradient icon backgrounds, swaps colored icons into vibrant brand-colored glyphs on dark obsidian glass, brightens dark neutral strokes on light icons, and softly dims complex game artwork.\n- **Tinted Mode:** Unifies every icon with 10 color presets or custom **Red / Green / Blue** sliders + intensity control.\n- **Dimmed Mode:** Gently lowers icon brightness while preserving original colors.\n- **Live Icons & Preview:** Themes live Calendar and Clock icons, and includes a live 4-icon preview inside **Settings → Paint**."
+          "markdown": "Automatically transforms your app icons into **Dark Mode** or **Tinted** icons (inspired by iOS 18+) with a live **Home Screen Paintbrush** editor — no icon packs or SnowBoard required.\n\n- **Home Screen Paintbrush Editor:** Long-press your Home Screen (wiggle mode) and tap the floating Paintbrush button to customize modes & slide colors in real time.\n- **Dark Mode (Flood-Fill v2.0):** Cleanly separates backgrounds from the outer edges, preserving split headers (Notes), interior white details (Google Docs, Safari, YouTube), silver gears (Settings, Camera), and removing white side halos.\n- **Tinted Mode:** Hue-separated perceptual tonal ramp keeps Photos petals and Safari's compass needle sharp and layered, paired with a visual **Rainbow Color Bar** in **Settings → Paint**.\n- **Live Calendar & Clock:** Continuous squircle Calendar icon + themed dark/tinted Clock dial & moving hands."
         },
         {
           "class": "DepictionSeparatorView"
@@ -52,12 +52,24 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "Version 1.1.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Added iOS 18-style **Home Screen Paintbrush button** in wiggle/editing mode with a frosted live customization sheet that updates icons in real time.\n- Added an interactive **Rainbow Spectrum + Vividness Color Bar** with hex preview inside **Settings → Paint**.\n- Upgraded icon engine to connected flood-fill segmentation: fixes Notes yellow header, Settings inner gears, Google Docs white lines, white side borders, and Clock's dark circular dial.\n- Fixed Calendar icon square corners with continuous squircle mask enforcement.\n- Upgraded Tinted Mode with hue-separated tonal mapping & local edge contrast so Photos petals and Safari's compass needle remain crisp and distinct."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "Version 1.0.0",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Initial universal release (`armv7` + `arm64`) for iOS 7.0 – 12.5.8.\n- Automatic iOS 18-style Dark Mode, Tinted Mode (10 presets + RGB sliders), and Dimmed Mode.\n- Live Calendar & Clock icon theming, fast `NSCache` caching, and responsive 4-icon Settings preview."
+          "markdown": "- Initial universal release (`armv7` + `arm64`) for iOS 7.0 – 12.5.8."
         }
       ]
     }
