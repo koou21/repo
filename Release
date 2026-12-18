@@ -1,0 +1,19 @@
+Origin: koou21's Repo
+Label: koou21's Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Date: Fri, 18 Dec 2026 06:04:56 +0000
+Architectures: iphoneos-arm
+Components: main
+Description: Jailbreak tweaks by koou21.
+MD5Sum:
+ b82c94a24c5a6bd4d5febd98581b4655       1979 Packages
+ 94b536b4d13ffe08aed4706eab477c78        895 Packages.gz
+ c020ea38348c590fc7b367bd51d7419d       1028 Packages.bz2
+ d36bbb0757598c478fb4ba74a7ffb9a3        948 Packages.xz
+SHA256:
+ 04b41597407f89f4b674a83572ee8d58f16412da916495c583eaee58a1de8096       1979 Packages
+ 591d7e6a559c490b99f52679e9b2c11a3fb2dfe46a7e3f830ba68a70c687d0bd        895 Packages.gz
+ 0fa0de79e095a299124e01030e79cea880b2ceb63d7daab7f72012638e7e205c       1028 Packages.bz2
+ 61db8c736ea7ba330b1f0f5bedc0f3a770742971ea135ffdf50a48dd6d4c0b41        948 Packages.xz

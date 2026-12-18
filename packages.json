@@ -1,0 +1,26 @@
+[
+  {
+    "package": "com.koou21.padfulldate",
+    "name": "PadFullDate",
+    "version": "1.0.4",
+    "description": "Modern iPad status bar with full localized weekday and month date for iOS 7-12.",
+    "section": "Tweaks",
+    "architecture": "iphoneos-arm",
+    "icon": "https://koou21.github.io/repo/icons/com.koou21.padfulldate.png",
+    "depiction": "https://koou21.github.io/repo/depictions/com.koou21.padfulldate/info.html",
+    "homepage": "https://github.com/koou21/PadFullDate",
+    "deb": "debs/com.koou21.padfulldate_1.0.4_iphoneos-arm.deb"
+  },
+  {
+    "package": "com.koou21.paint",
+    "name": "Paint",
+    "version": "1.1.0",
+    "description": "Automatic iOS 18-style Dark and Tinted app icons for iOS 7-12 without SnowBoard or icon packs.",
+    "section": "Tweaks",
+    "architecture": "iphoneos-arm",
+    "icon": "",
+    "depiction": "https://koou21.github.io/repo/depictions/com.koou21.paint/info.html",
+    "homepage": "https://github.com/koou21/Paint",
+    "deb": "debs/com.koou21.paint_1.1.0_iphoneos-arm.deb"
+  }
+]

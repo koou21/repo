@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paint</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, Helvetica Neue, Helvetica, Arial, sans-serif;
+      background: #f2f2f7;
+      color: #1c1c1e;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #000000; color: #f2f2f7; }
+      .panel { background: #1c1c1e; border-color: #2c2c2e; }
+      .muted { color: #98989d; }
+    }
+    .panel {
+      background: #ffffff;
+      border: 1px solid #d1d1d6;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+    h2 { margin: 0 0 8px; font-size: 17px; }
+    .muted { color: #6e6e73; font-size: 13px; }
+    ul { margin: 6px 0 0; padding-left: 18px; }
+    li { margin-bottom: 5px; }
+    a { color: #007aff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h2>Paint</h2>
+    <p>Automatically transforms your iOS app icons into <strong>iOS 18-style Dark Mode</strong> or <strong>Tinted</strong> icons — with a live <strong>Home Screen Paintbrush</strong> editor and no SnowBoard or icon packs required.</p>
+  </div>
+
+  <div class="panel">
+    <h2>Modes &amp; Features</h2>
+    <ul>
+      <li><strong>Home Screen Paintbrush Editor (iOS 18 Style):</strong> Long-press your Home Screen (wiggle mode) and tap the floating Paintbrush button to switch modes and slide colors while watching icons update live in real time.</li>
+      <li><strong>Dark Mode (Flood-Fill v2.0):</strong> Preserves split headers (Notes), interior white symbols surrounded by color (Google Docs, Safari, YouTube), silver metallic gears (Settings, Camera), and eliminates white edge halos.</li>
+      <li><strong>Tinted Mode (Multi-Layer Tonal Ramp):</strong> Hue-separated perceptual tonal ramp + local layer contrast keeps Photos petals and Safari's compass needle razor-sharp, paired with a visual Rainbow Color Bar in <strong>Settings → Paint</strong>.</li>
+      <li><strong>Live Calendar &amp; Clock:</strong> Themes Calendar with continuous squircle masking and transforms both the Clock face and live moving hands.</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h2>What's New in 1.1.0</h2>
+    <ul>
+      <li>Added floating iOS 18-style <strong>Paintbrush button &amp; live bottom sheet</strong> when editing the Home Screen.</li>
+      <li>Added interactive <strong>Rainbow Color Spectrum &amp; Vividness bars</strong> with live hex preview inside <strong>Settings → Paint</strong>.</li>
+      <li>Rebuilt background segmentation with connected flood-fill: fixes Notes, Settings inner gears, Google Docs white lines, white side borders, and Clock dark dial.</li>
+      <li>Fixed Calendar square corners with continuous iOS squircle mask protection.</li>
+      <li>Upgraded Tinted Mode tonal separation so Photos layers and Safari's red/white compass needle stay crisp and distinct.</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h2>Compatibility</h2>
+    <p>iOS 7.0 – 12.5.8 &bull; Universal <code>armv7</code> + <code>arm64</code> &bull; Requires MobileSubstrate / libhooker and PreferenceLoader.</p>
+    <p><a href="https://github.com/koou21/Paint">View Source Code on GitHub</a></p>
+  </div>
+</body>
+</html>

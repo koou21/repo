@@ -1,0 +1,41 @@
+Package: com.koou21.padfulldate
+Name: PadFullDate
+Description: Modern iPad status bar with full localized weekday and month date for iOS 7-12.
+Maintainer: lukas <umserhumanoqualquer01@gmail.com>
+Author: lukas
+Section: Tweaks
+Homepage: https://github.com/koou21/PadFullDate
+Icon: https://koou21.github.io/repo/icons/com.koou21.padfulldate.png
+Depiction: https://koou21.github.io/repo/depictions/com.koou21.padfulldate/info.html
+SileoDepiction: https://koou21.github.io/repo/depictions/com.koou21.padfulldate/sileo.json
+Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 13.0)
+Architecture: iphoneos-arm
+Version: 1.0.4
+Installed-Size: 452
+Filename: debs/com.koou21.padfulldate_1.0.4_iphoneos-arm.deb
+Size: 96902
+MD5sum: 5964110e6499209fe449bd231234f91a
+SHA1: bb45a0bc10263c95a5337af50abdb7099867767b
+SHA256: a975e428fecd30da5083d4419f0f1572b1e7e76c8a19eaf92213264fcdca6c5e
+SHA512: fec2e676682c951a6ed2bb24347ea6200708c7dcf60f9add6d332bec1e179e0519ef8125fa025da2b8b892ddc7856578582a2aa6c1ae0b3260036ca74875ca4c
+
+Package: com.koou21.paint
+Name: Paint
+Description: Automatic iOS 18-style Dark and Tinted app icons for iOS 7-12 without SnowBoard or icon packs.
+Maintainer: lukas <umserhumanoqualquer01@gmail.com>
+Author: lukas
+Section: Tweaks
+Homepage: https://github.com/koou21/Paint
+Depiction: https://koou21.github.io/repo/depictions/com.koou21.paint/info.html
+SileoDepiction: https://koou21.github.io/repo/depictions/com.koou21.paint/sileo.json
+Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 13.0)
+Architecture: iphoneos-arm
+Version: 1.1.0
+Installed-Size: 640
+Filename: debs/com.koou21.paint_1.1.0_iphoneos-arm.deb
+Size: 198210
+MD5sum: a51b7e4d9c7bef233fddcf5b09bc5d44
+SHA1: 49c3f39a6cc93ee474aadf67ff44de2665ff0011
+SHA256: 6350adf239f5cdf02b2cc1d4bdf9d5ae2a292614c9e0afa7198a1fab08dbd654
+SHA512: 807a53e32985b62d69999f04b03dbec886fda5ae9fad5965e38a0b8c674cf9074a3f54cbfc0e4a72cbc1fd17be514a61bf507109c9ded56af02b209e6489f865
+

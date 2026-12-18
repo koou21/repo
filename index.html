@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>koou21's Repo</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c101b;
+      --card: #141a29;
+      --border: rgba(255,255,255,0.09);
+      --text: #f3f6fc;
+      --muted: #9aa6be;
+      --accent: #3b82f6;
+      --sileo: #2cb1bc;
+      --zebra: #2c3347;
+      --cydia: #9c6644;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 32px 16px 56px;
+    }
+    .container { max-width: 700px; margin: 0 auto; }
+    .hero { text-align: center; margin-bottom: 28px; }
+    .hero img {
+      width: 92px;
+      height: 92px;
+      border-radius: 24px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+      margin-bottom: 14px;
+      border: 1px solid rgba(255,255,255,0.14);
+    }
+    h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: -0.02em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 15px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .section-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+    }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.88; }
+    .btn-sileo { background: var(--sileo); }
+    .btn-zebra { background: var(--zebra); border: 1px solid rgba(255,255,255,0.14); }
+    .btn-cydia { background: var(--cydia); }
+    .repo-url {
+      display: block;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      color: #93c5fd;
+      text-align: center;
+      word-break: break-all;
+      margin-top: 12px;
+    }
+    .pkg-list { display: flex; flex-direction: column; gap: 12px; }
+    .pkg {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: inherit;
+    }
+    .pkg:hover { border-color: rgba(59,130,246,0.5); }
+    .pkg img {
+      width: 52px;
+      height: 52px;
+      border-radius: 13px;
+      flex-shrink: 0;
+    }
+    .pkg-placeholder {
+      width: 52px;
+      height: 52px;
+      border-radius: 13px;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 20px;
+      color: #fff;
+    }
+    .pkg-info { min-width: 0; flex: 1; }
+    .pkg-name { font-weight: 600; font-size: 16px; }
+    .pkg-ver {
+      font-size: 12px;
+      color: #93c5fd;
+      background: rgba(59,130,246,0.15);
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-left: 6px;
+      font-weight: 600;
+    }
+    .pkg-desc { color: var(--muted); font-size: 13px; margin-top: 3px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 24px;
+    }
+    footer a { color: #93c5fd; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <img src="CydiaIcon.png" alt="koou21">
+      <h1>koou21's Repo</h1>
+      <p class="subtitle">Personal jailbreak APT repository for iOS tweaks</p>
+    </div>
+
+    <div class="card">
+      <div class="section-title">Add Repository</div>
+      <div class="buttons">
+        <a class="btn btn-sileo" href="sileo://source/https://koou21.github.io/repo/">Add to Sileo</a>
+        <a class="btn btn-zebra" href="zbra://sources/add/https://koou21.github.io/repo/">Add to Zebra</a>
+        <a class="btn btn-cydia" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://koou21.github.io/repo/">Add to Cydia</a>
+      </div>
+      <code class="repo-url">https://koou21.github.io/repo/</code>
+    </div>
+
+    <div class="card">
+      <div class="section-title">Available Tweaks</div>
+      <div class="pkg-list" id="pkg-list">
+        <a class="pkg" href="depictions/com.koou21.padfulldate/info.html">
+          <img src="icons/com.koou21.padfulldate.png" alt="PadFullDate">
+          <div class="pkg-info">
+            <div><span class="pkg-name">PadFullDate</span><span class="pkg-ver">1.0.4</span></div>
+            <div class="pkg-desc">Modern iPad status bar with full localized weekday and month date for iOS 7-12.</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <footer>
+      Hosted on <a href="https://github.com/koou21/repo">GitHub (koou21/repo)</a>
+    </footer>
+  </div>
+
+  <script>
+    fetch('packages.json')
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(items) {
+        if (!items || !items.length) return;
+        var list = document.getElementById('pkg-list');
+        list.innerHTML = '';
+        items.forEach(function(pkg) {
+          var a = document.createElement('a');
+          a.className = 'pkg';
+          a.href = pkg.depiction || pkg.homepage || pkg.deb;
+          var iconEl;
+          if (pkg.icon) {
+            iconEl = document.createElement('img');
+            iconEl.src = pkg.icon;
+            iconEl.alt = pkg.name;
+          } else {
+            iconEl = document.createElement('div');
+            iconEl.className = 'pkg-placeholder';
+            iconEl.textContent = (pkg.name || 'T').charAt(0).toUpperCase();
+          }
+          var info = document.createElement('div');
+          info.className = 'pkg-info';
+          var titleRow = document.createElement('div');
+          var nameSpan = document.createElement('span');
+          nameSpan.className = 'pkg-name';
+          nameSpan.textContent = pkg.name;
+          var verSpan = document.createElement('span');
+          verSpan.className = 'pkg-ver';
+          verSpan.textContent = pkg.version;
+          titleRow.appendChild(nameSpan);
+          titleRow.appendChild(verSpan);
+          var desc = document.createElement('div');
+          desc.className = 'pkg-desc';
+          desc.textContent = pkg.description;
+          info.appendChild(titleRow);
+          info.appendChild(desc);
+          a.appendChild(iconEl);
+          a.appendChild(info);
+          list.appendChild(a);
+        });
+      })
+      .catch(function() {});
+  </script>
+</body>
+</html>

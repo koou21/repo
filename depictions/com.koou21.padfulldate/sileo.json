@@ -1,0 +1,90 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#1E40AF",
+  "headerImage": "https://koou21.github.io/repo/icons/com.koou21.padfulldate.png",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Modern iPad Full Date Status Bar",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Replaces the abbreviated iPad status bar date (e.g. `Sex 18 de dez` / `Fri Dec 18`) with the **full localized weekday and month name** (e.g. `Sexta-feira 18 de dezembro` / `Friday December 18`), automatically adapting to every iOS language.\n\n- **iOS 12:** Hooks `SBStatusBarStateAggregator` and `_UIStatusBar` to broadcast the full date across SpringBoard and all apps, with optional separators (`·`, `—`, `|`).\n- **iOS 7–11:** Brings the modern iPad layout (Time + Full Date on the left, Wi-Fi/Signal + Battery on the right, hiding `iPad` carrier text), or keep the classic centered layout.\n- **Settings Panel:** Configure punctuation, 4 capitalization modes, separator, optional year, locale override, and live preview in **Settings → PadFullDate**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 7.0 – 12.5.8 (iPad)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architectures",
+          "text": "armv7 + arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "lukas (koou21)"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code on GitHub",
+          "action": "https://github.com/koou21/PadFullDate"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.0.4",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Added custom dark-blue star icon for PadFullDate in Settings and package managers.\n- Migrated package depictions and updates to the unified `koou21.github.io/repo` APT repository."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.0.3",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Direct `SBStatusBarStateAggregator` hooking on iOS 12 (verified on iOS 12.5.8 / Amethyst libhooker).\n- Enabled Time & Date Separator (`·`, `—`, `|`) on iOS 12.\n- Fixed Settings live preview layout on iPad Split View and hid iOS 7–11-only toggles on iOS 12+."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial universal release (`armv7` + `arm64`) for iOS 7.0 – 12.5.8."
+        }
+      ]
+    }
+  ]
+}
