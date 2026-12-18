@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paint</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, Helvetica Neue, Helvetica, Arial, sans-serif;
+      background: #f2f2f7;
+      color: #1c1c1e;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #000000; color: #f2f2f7; }
+      .panel { background: #1c1c1e; border-color: #2c2c2e; }
+      .muted { color: #98989d; }
+    }
+    .panel {
+      background: #ffffff;
+      border: 1px solid #d1d1d6;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+    h2 { margin: 0 0 8px; font-size: 17px; }
+    .muted { color: #6e6e73; font-size: 13px; }
+    ul { margin: 6px 0 0; padding-left: 18px; }
+    li { margin-bottom: 5px; }
+    a { color: #007aff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h2>Paint</h2>
+    <p>Automatically transforms your iOS app icons into <strong>iOS 18-style Dark Mode</strong> or <strong>Tinted</strong> icons — without needing SnowBoard or icon packs.</p>
+  </div>
+
+  <div class="panel">
+    <h2>Modes &amp; Features</h2>
+    <ul>
+      <li><strong>Dark Mode (iOS 18 Style):</strong> Replaces light backgrounds with obsidian dark tiles, swaps solid/gradient colored app backgrounds into glowing brand-colored glyphs on dark glass, and softly dims complex game artwork.</li>
+      <li><strong>Tinted Mode (iOS 18 Style):</strong> Tints every icon on your Home Screen using 10 color presets or custom RGB sliders + intensity control.</li>
+      <li><strong>Dimmed Mode:</strong> Preserves original colors with gentle dark-mode brightness reduction.</li>
+      <li><strong>Live Calendar &amp; Clock:</strong> Themes both the live Calendar icon and the animated Clock face &amp; hands.</li>
+      <li><strong>Live Preview:</strong> Configure everything in <strong>Settings → Paint</strong> with a live 4-icon preview banner.</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h2>Compatibility</h2>
+    <p>iOS 7.0 – 12.5.8 &bull; Universal <code>armv7</code> + <code>arm64</code> &bull; Requires MobileSubstrate / libhooker and PreferenceLoader.</p>
+    <p><a href="https://github.com/koou21/Paint">View Source Code on GitHub</a></p>
+  </div>
+</body>
+</html>

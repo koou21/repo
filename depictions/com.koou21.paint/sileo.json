@@ -1,0 +1,65 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#409CFF",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "iOS 18-Style Dark & Tinted Icons",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Automatically transforms your app icons into **Dark Mode** or **Tinted** icons (inspired by iOS 18+) with zero icon packs or SnowBoard required.\n\n- **Dark Mode:** Detects flat & gradient icon backgrounds, swaps colored icons into vibrant brand-colored glyphs on dark obsidian glass, brightens dark neutral strokes on light icons, and softly dims complex game artwork.\n- **Tinted Mode:** Unifies every icon with 10 color presets or custom **Red / Green / Blue** sliders + intensity control.\n- **Dimmed Mode:** Gently lowers icon brightness while preserving original colors.\n- **Live Icons & Preview:** Themes live Calendar and Clock icons, and includes a live 4-icon preview inside **Settings → Paint**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 7.0 – 12.5.8 (iPhone & iPad)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architectures",
+          "text": "armv7 + arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "lukas (koou21)"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code on GitHub",
+          "action": "https://github.com/koou21/Paint"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial universal release (`armv7` + `arm64`) for iOS 7.0 – 12.5.8.\n- Automatic iOS 18-style Dark Mode, Tinted Mode (10 presets + RGB sliders), and Dimmed Mode.\n- Live Calendar & Clock icon theming, fast `NSCache` caching, and responsive 4-icon Settings preview."
+        }
+      ]
+    }
+  ]
+}
